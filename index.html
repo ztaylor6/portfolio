@@ -3,16 +3,34 @@
   <head>
     <title>DevPortfolio</title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <%= csrf_meta_tags %>
-    <%= csp_meta_tag %>
-
-    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
-    <%= javascript_importmap_tags %>
+    
+    <link rel="stylesheet" href="style.css"> 
   </head>
 
   <body>
     <main>
-      <%= yield %>
+      <h1>My Page!</h1>
+      
+      <p>Welcome to my page, my name is <strong>Zach Taylor</strong></p>
+      
+      <p>I am a computer science major at the University of Memphis, I don't have much expertise now, but you just wait!</p>
+      
+      <p>
+        email: <a href="mailto:ztaylor6@memphis.edu">ztaylor6@memphis.edu</a> | 
+        phone: 555-555-5555 | 
+        location: Memphis, TN
+      </p>
+
+      <p>I don't have a linkedin, but here's my github:
+        <a href="https://github.com/ztaylor6" target="_blank">github.com/ztaylor6</a>
+      </p>
+
+      <p>
+        Links: 
+        <a href="about.html">About</a> | 
+        <a href="work.html">Work</a>
+      </p>
+
     </main>
   </body>
 </html>
